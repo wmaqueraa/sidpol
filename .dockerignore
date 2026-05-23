@@ -1,0 +1,6 @@
+node_modules
+npm-debug.log
+database_sidpol.db
+database_sidpol.db-journal
+.git
+.DS_Store

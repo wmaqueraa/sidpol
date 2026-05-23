@@ -1,0 +1,19 @@
+{
+  "name": "api-sidpol",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+ 
+  "scripts": {
+  "start": "node app.js",
+  "dev": "node --watch app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "express": "^5.2.1"
+  }
+}
